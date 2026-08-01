@@ -23,7 +23,7 @@ LearnMate AI is an AI-powered personalized learning assistant developed using **
 # 📂 Project Structure
 LearnMate-AI/
 │
-├── app.py                  # Main Streamlit application
+├── lab.py                  # Main Streamlit application
 ├── student_data.json       # Stores student progress
 ├── requirements.txt        # Required Python libraries
 ├── README.md               # Project documentation
